@@ -1,0 +1,7 @@
+# Fichiers compiles et generes par NetBeans
+build/
+dist/
+*.class
+
+# Reglages propres a chaque ordinateur
+nbproject/private/
