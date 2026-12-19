@@ -76,7 +76,7 @@ public class TPPressing {
                     String tel = sc.next();
                     System.out.println("Date debut (aaaa-mm-jj) :");
                     LocalDate deb = LocalDate.parse(sc.next());
-                    System.out.println("Date fin (jaaaa-mm-jj) :");
+                    System.out.println("Date fin (aaaa-mm-jj) :");
                     LocalDate fin = LocalDate.parse(sc.next());
                     e.lister(nom, tel, deb, fin);
                 }

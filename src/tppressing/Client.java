@@ -41,7 +41,7 @@ public class Client {
     
     public String toString() {
         String ch = nom + " (tel : " + tel;
-        if (email != null) {
+        if (email != null && !email.equals("")) {   //pas d'email vide affiche
             ch += ", email : " + email;
         }
         return ch + ")";
