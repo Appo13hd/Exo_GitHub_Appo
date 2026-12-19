@@ -2,7 +2,8 @@
 
 Projet réalisé dans le cadre du cours de programmation objet en Java (EPF, 2e année, groupe HB).
 
-**Auteurs :** Appoline HENNER-DEBLADIS **
+**Auteurs :** Appoline HENNER-DEBLADIS
+
 **Dépôt suivi avec Git/GitHub dans le cadre du TP CN3.**
 
 ## Contexte
