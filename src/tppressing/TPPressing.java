@@ -63,8 +63,8 @@ public class TPPressing {
             choix = sc.nextInt();
 
             switch (choix) {
-                case 1 -> e.deposer();
-                case 2 -> e.retirer();
+                case 1 -> e.deposer(sc);
+                case 2 -> e.retirer(sc);
                 case 3 -> {
                     System.out.println("Date (aaaa-mm-jj) :");
                     e.lister(LocalDate.parse(sc.next()));

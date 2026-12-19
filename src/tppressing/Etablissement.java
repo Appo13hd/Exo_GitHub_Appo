@@ -147,8 +147,7 @@ private String nom;
 }
  
  
- public void deposer() {
-        Scanner sc = new Scanner(System.in);
+ public void deposer(Scanner sc) {   //on recoit le Scanner du main pour ne pas en creer un deuxieme
         System.out.println("Nom du client :");
         String nomC = sc.next();
         System.out.println("Telephone :");
@@ -191,8 +190,7 @@ private String nom;
  
         
         
-      public void retirer() {
-        Scanner sc = new Scanner(System.in);
+      public void retirer(Scanner sc) {
         System.out.println("Nom du client :");
         String nomC = sc.next();
         System.out.println("Telephone :");
